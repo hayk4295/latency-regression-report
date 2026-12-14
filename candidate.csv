@@ -1,0 +1,12 @@
+route,status,latency_ms
+GET /api/cart,200,41
+GET /api/cart,200,46
+GET /api/cart,200,51
+GET /api/cart,200,58
+GET /api/cart,200,85
+GET /api/cart,503,89
+GET /healthz,200,5
+GET /healthz,200,6
+GET /healthz,200,7
+GET /healthz,200,8
+GET /healthz,200,9
